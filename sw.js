@@ -1,5 +1,5 @@
-const files = ["192.png", "512.png", "a3.html", "a3.webmanifest", "app.webmanifest", "apple-touch-icon-180x180.png", "apple-touch-icon-precomposed.png", "apple-touch-icon.png", "chi_sim.traineddata", "demo-feed.json", "demo.html", "engine.js", "excel-CEW1p-_N.js", "icon-check.css", "index-B6UmMeOs.js", "index-B7DBUu3m.css", "index.html", "local-icon.js", "ocr-worker.js", "sets.json", "src-Avk7pkKS.js"],
-  version = "brick-shelf:" + self.registration.scope + ":" + "ffe7955fada9b7f5";
+const files = ["192.png", "512.png", "a3.html", "a3.webmanifest", "app.webmanifest", "apple-touch-icon-180x180.png", "apple-touch-icon-precomposed.png", "apple-touch-icon.png", "chi_sim.traineddata", "demo-feed.json", "demo.html", "engine.js", "excel-BRXAOfSy.js", "icon-check.css", "index-DCd7JUO2.js", "index-Doamf8Nv.css", "index.html", "local-icon.js", "ocr-worker.js", "sets.json", "src-DDnrqNeL.js"],
+  version = "brick-shelf:" + self.registration.scope + ":" + "d43589df351753b2";
 const here = self.registration.scope;
 self.addEventListener("install", (e) =>
   e.waitUntil(
